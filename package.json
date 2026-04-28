@@ -1,0 +1,23 @@
+{
+  "name": "playwright-e2e-automation",
+  "version": "1.0.0",
+  "description": "End-to-End Automation Testing project using JavaScript and Playwright.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.42.1"
+  }
+}
